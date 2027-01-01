@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timetable | CampusDesk Student ERP</title>
+  <meta name="description" content="Weekly college class timetable built with HTML tables and colspan.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="timetable.html" class="active">Timetable</a>
+        <a href="results.html">Results &amp; Marks</a>
+        <a href="fees.html">Fees &amp; Payments</a>
+        <a href="profile.html">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026CS042<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <h1>Weekly Timetable</h1>
+        <div class="student-tag">
+          <span>B.Tech CS · Section A</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <main class="content">
+
+        <section class="card">
+          <div class="card-header">
+            <h3>Monday to Friday Schedule</h3>
+            <span class="badge badge-green">Room LH-204 (Main Block)</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>09:00–10:00</th>
+                  <th>10:00–11:00</th>
+                  <th>11:15–12:15</th>
+                  <th>12:15–01:15</th>
+                  <th>01:15–02:00</th>
+                  <th>02:00–03:00</th>
+                  <th>03:00–04:00</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Monday</strong></td>
+                  <td>Maths I</td>
+                  <td>C Prog.</td>
+                  <td>Physics</td>
+                  <td>Electrical</td>
+                  <td rowspan="5" class="break-slot">L<br>U<br>N<br>C<br>H</td>
+                  <td colspan="2" class="lab-slot">C &amp; Web Lab (Lab 3)</td>
+                </tr>
+                <tr>
+                  <td><strong>Tuesday</strong></td>
+                  <td>Physics</td>
+                  <td>Electrical</td>
+                  <td>Comm. Skills</td>
+                  <td>Maths I</td>
+                  <td>C Prog.</td>
+                  <td>Library</td>
+                </tr>
+                <tr>
+                  <td><strong>Wednesday</strong></td>
+                  <td>C Prog.</td>
+                  <td>Maths I</td>
+                  <td colspan="2" class="lab-slot">Physics Lab (Block B)</td>
+                  <td>Electrical</td>
+                  <td>Sports</td>
+                </tr>
+                <tr>
+                  <td><strong>Thursday</strong></td>
+                  <td>Electrical</td>
+                  <td>Physics</td>
+                  <td>C Prog.</td>
+                  <td>Comm. Skills</td>
+                  <td>Maths I</td>
+                  <td>Tutorial</td>
+                </tr>
+                <tr>
+                  <td><strong>Friday</strong></td>
+                  <td>C Prog.</td>
+                  <td>Maths I</td>
+                  <td>Physics</td>
+                  <td>Mentoring</td>
+                  <td colspan="2" class="lab-slot">C &amp; Web Lab (Lab 3)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Faculty Directory Cards -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Subject Faculty Contacts</h3>
+          </div>
+          <div class="card-body">
+            <div class="three-col">
+              <div class="stat-card">
+                <div class="label">CS101 · Programming in C</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Dr. Neha Kulkarni</div>
+                <div class="hint">Cabin: CS-102 · Mon–Fri</div>
+                <div class="hint">neha.k@campus.edu</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">MA101 · Mathematics I</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Prof. Rajesh Verma</div>
+                <div class="hint">Cabin: M-204 · Tue–Fri</div>
+                <div class="hint">r.verma@campus.edu</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">PH101 · Engineering Physics</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Dr. Suresh Menon</div>
+                <div class="hint">Cabin: B-110 · Mon–Thu</div>
+                <div class="hint">s.menon@campus.edu</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">EE101 · Basic Electrical</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Prof. Kavita Rao</div>
+                <div class="hint">Cabin: E-105 · Mon–Fri</div>
+                <div class="hint">kavita.r@campus.edu</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">HS101 · Comm. Skills</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Ms. Ananya Iyer</div>
+                <div class="hint">Cabin: H-08 · Tue &amp; Thu</div>
+                <div class="hint">ananya.i@campus.edu</div>
+              </div>
+              <div class="stat-card">
+                <div class="label">CS102 · C &amp; Web Lab</div>
+                <div class="hint" style="margin-top: 6px; font-weight: 700; color: #1e293b;">Mr. Vikram Joshi</div>
+                <div class="hint">Computer Lab 3 · Mon &amp; Fri</div>
+                <div class="hint">v.joshi@campus.edu</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+        <span>Built using pure HTML &amp; CSS only</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

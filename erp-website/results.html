@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results &amp; Marks | CampusDesk Student ERP</title>
+  <meta name="description" content="Semester 1 marks table, SGPA calculation, and simple CSS bar chart.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="results.html" class="active">Results &amp; Marks</a>
+        <a href="fees.html">Fees &amp; Payments</a>
+        <a href="profile.html">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026CS042<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <h1>Results &amp; Marks</h1>
+        <div class="student-tag">
+          <span>Semester 1 · Provisional</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <main class="content">
+
+        <!-- Summary Cards -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="label">SGPA (Sem 1)</div>
+            <div class="value">8.39</div>
+            <div class="hint">Out of 10.00 scale</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Total Marks</div>
+            <div class="value">501 / 600</div>
+            <div class="hint">83.5% aggregate</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Credits Earned</div>
+            <div class="value">18</div>
+            <div class="hint">All 6 subjects passed</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Result Status</div>
+            <div class="value" style="color: #15803d;">PASS</div>
+            <div class="hint">First Class with Distinction</div>
+          </div>
+        </section>
+
+        <!-- Simple Pure CSS Vertical Bar Chart -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Subject Marks Comparison (Out of 100)</h3>
+          </div>
+          <div class="card-body">
+            <div class="chart-box">
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 88%;"><span class="chart-score">88</span></div>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 82%;"><span class="chart-score">82</span></div>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 74%;"><span class="chart-score">74</span></div>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 79%;"><span class="chart-score">79</span></div>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 86%;"><span class="chart-score">86</span></div>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar" style="height: 92%;"><span class="chart-score">92</span></div>
+              </div>
+            </div>
+            <div class="chart-labels">
+              <span>CS101</span>
+              <span>MA101</span>
+              <span>PH101</span>
+              <span>EE101</span>
+              <span>HS101</span>
+              <span>CS102</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Marks Table -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Detailed Score Card</h3>
+            <span class="badge badge-blue">Provisional Marksheet</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Subject</th>
+                  <th>Credits</th>
+                  <th>Internal (40)</th>
+                  <th>Exam / Lab (60)</th>
+                  <th>Total (100)</th>
+                  <th>Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CS101</td>
+                  <td><strong>Programming in C</strong></td>
+                  <td>4</td>
+                  <td>36</td>
+                  <td>52</td>
+                  <td><strong>88</strong></td>
+                  <td><span class="badge badge-green">A+ (9)</span></td>
+                </tr>
+                <tr>
+                  <td>MA101</td>
+                  <td><strong>Engineering Mathematics I</strong></td>
+                  <td>4</td>
+                  <td>33</td>
+                  <td>49</td>
+                  <td><strong>82</strong></td>
+                  <td><span class="badge badge-green">A (8)</span></td>
+                </tr>
+                <tr>
+                  <td>PH101</td>
+                  <td><strong>Engineering Physics</strong></td>
+                  <td>3</td>
+                  <td>29</td>
+                  <td>45</td>
+                  <td><strong>74</strong></td>
+                  <td><span class="badge badge-blue">B+ (7)</span></td>
+                </tr>
+                <tr>
+                  <td>EE101</td>
+                  <td><strong>Basic Electrical Engineering</strong></td>
+                  <td>3</td>
+                  <td>31</td>
+                  <td>48</td>
+                  <td><strong>79</strong></td>
+                  <td><span class="badge badge-green">A (8)</span></td>
+                </tr>
+                <tr>
+                  <td>HS101</td>
+                  <td><strong>Communication Skills</strong></td>
+                  <td>2</td>
+                  <td>35</td>
+                  <td>51</td>
+                  <td><strong>86</strong></td>
+                  <td><span class="badge badge-green">A+ (9)</span></td>
+                </tr>
+                <tr>
+                  <td>CS102</td>
+                  <td><strong>C Programming &amp; Web Lab</strong></td>
+                  <td>2</td>
+                  <td>38</td>
+                  <td>54</td>
+                  <td><strong>92</strong></td>
+                  <td><span class="badge badge-green">O (10)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="note-box">
+          <strong>Grading Scale:</strong> O = 10 (90–100) · A+ = 9 (85–89) · A = 8 (75–84) · B+ = 7 (65–74) · B = 6 (55–64).
+          SGPA = (36 + 32 + 21 + 24 + 18 + 20) &divide; 18 = <strong>8.39</strong>.
+        </div>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+        <span>Built using pure HTML &amp; CSS only</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

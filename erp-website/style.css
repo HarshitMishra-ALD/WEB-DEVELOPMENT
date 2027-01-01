@@ -1,0 +1,716 @@
+/* =====================================================================
+   CampusDesk — Simple College Student ERP Stylesheet
+   Built with pure CSS3 (No JavaScript, No Frameworks)
+   Organized section by section so it is easy to read and explain.
+   ===================================================================== */
+
+/* 1. Color Variables (Easy to customize in one place) */
+:root {
+  --bg: #f4f6f9;          /* Main page background */
+  --surface: #ffffff;     /* Cards and header background */
+  --sidebar: #1b263b;     /* Left menu dark blue background */
+  --sidebar-hover: #2c3a55;
+  --accent: #0f766e;      /* Main teal button/highlight color */
+  --accent-dark: #0d5e58;
+  --text: #1e293b;        /* Main dark text */
+  --text-light: #64748b;  /* Secondary muted text */
+  --border: #e2e8f0;      /* Light gray divider border */
+
+  /* Status colors */
+  --green: #15803d;
+  --green-bg: #dcfce7;
+  --amber: #b45309;
+  --amber-bg: #fef3c7;
+  --red: #b91c1c;
+  --red-bg: #fee2e2;
+  --blue: #1d4ed8;
+  --blue-bg: #dbeafe;
+}
+
+/* 2. Basic Reset & Page Font */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 3. Main Page Layout (Sidebar on left + Content on right) */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Sidebar Menu */
+.sidebar {
+  width: 230px;
+  background-color: var(--sidebar);
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand h2 {
+  font-size: 18px;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+
+.brand p {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.menu {
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #cbd5e1;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.menu a:hover {
+  background-color: var(--sidebar-hover);
+  color: #ffffff;
+}
+
+/* Highlights the current open page in the sidebar */
+.menu a.active {
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.sidebar-footer strong {
+  display: block;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+/* Right Main Area */
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* Top Header Bar */
+.topbar {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.topbar h1 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.student-tag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content Container */
+.content {
+  padding: 24px 28px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Welcome Banner (Dashboard top box) */
+.welcome-box {
+  background-color: var(--sidebar);
+  color: #ffffff;
+  padding: 22px 26px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.welcome-box h2 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.welcome-box p {
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* 4. Buttons */
+.btn {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-dark);
+}
+
+.btn-outline {
+  background-color: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background-color: #f1f5f9;
+}
+
+/* 5. Summary Stat Cards Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.stat-card .label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--text-light);
+}
+
+.stat-card .value {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 6px 0 4px;
+  color: var(--text);
+}
+
+.stat-card .hint {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* 6. Two-Column Section Layout */
+.two-col {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+
+.equal-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+/* 7. General White Cards */
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-header h3 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.card-header a {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.card-header a:hover {
+  text-decoration: underline;
+}
+
+.card-body {
+  padding: 18px 20px;
+}
+
+/* 8. Tables */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background-color: #f8fafc;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Timetable Lab Cell Highlight */
+.lab-slot {
+  background-color: #ecfdf5;
+  color: #065f46;
+  font-weight: 600;
+  text-align: center;
+}
+
+.break-slot {
+  background-color: #f1f5f9;
+  color: var(--text-light);
+  text-align: center;
+  font-style: italic;
+}
+
+/* 9. Status Badges */
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.badge-green { background-color: var(--green-bg); color: var(--green); }
+.badge-amber { background-color: var(--amber-bg); color: var(--amber); }
+.badge-red   { background-color: var(--red-bg);   color: var(--red); }
+.badge-blue  { background-color: var(--blue-bg);  color: var(--blue); }
+
+/* 10. Pure CSS Progress Bars (For Attendance & Marks) */
+.progress-item {
+  margin-bottom: 14px;
+}
+
+.progress-item:last-child {
+  margin-bottom: 0;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 9px;
+  background-color: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar.small {
+  width: 120px;
+  height: 8px;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background-color: var(--accent);
+}
+
+.progress-fill.good { background-color: #16a34a; }
+.progress-fill.warn { background-color: #d97706; }
+.progress-fill.low  { background-color: #dc2626; }
+
+/* 11. Simple Info / Warning Note Box */
+.note-box {
+  padding: 13px 16px;
+  border-radius: 8px;
+  background-color: var(--blue-bg);
+  color: #1e3a8a;
+  font-size: 13px;
+  border-left: 4px solid var(--blue);
+}
+
+.note-box.warn {
+  background-color: var(--amber-bg);
+  color: #78350f;
+  border-left-color: var(--amber);
+}
+
+/* 12. Notice List & Expandable Details (Pure HTML) */
+.notice-list {
+  list-style: none;
+}
+
+.notice-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.notice-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.notice-list li:first-child {
+  padding-top: 0;
+}
+
+.notice-title {
+  font-weight: 600;
+  font-size: 13.5px;
+  display: block;
+}
+
+.notice-meta {
+  font-size: 12px;
+  color: var(--text-light);
+  margin-top: 2px;
+  display: block;
+}
+
+details.faq {
+  border-bottom: 1px solid var(--border);
+}
+
+details.faq:last-child {
+  border-bottom: none;
+}
+
+details.faq summary {
+  padding: 14px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+details.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+details.faq summary:hover {
+  background-color: #f8fafc;
+}
+
+details.faq p {
+  padding: 0 20px 14px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+/* 13. Simple CSS Vertical Bar Chart (Results Page) */
+.chart-box {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 12px;
+  height: 200px;
+  padding: 28px 16px 0;
+  border-bottom: 2px solid var(--border);
+}
+
+.chart-col {
+  flex: 1;
+  max-width: 72px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.chart-bar {
+  position: relative;
+  width: 100%;
+  background-color: var(--accent);
+  border-radius: 6px 6px 0 0;
+  transition: opacity 0.2s;
+}
+
+.chart-score {
+  position: absolute;
+  top: -22px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.chart-bar:hover {
+  opacity: 0.82;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+  padding: 10px 16px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.chart-labels span {
+  flex: 1;
+  max-width: 72px;
+  text-align: center;
+}
+
+/* 14. Profile Details List */
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 13.5px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row .key {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+.info-row .val {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* 15. Forms */
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13.5px;
+  background-color: #ffffff;
+  color: var(--text);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.form-group textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* 16. Footer */
+.footer {
+  margin-top: auto;
+  padding: 14px 28px;
+  border-top: 1px solid var(--border);
+  background-color: var(--surface);
+  font-size: 12px;
+  color: var(--text-light);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* 17. Responsive Rules for Tablets & Phones */
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .two-col,
+  .three-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Stack sidebar on top as a neat horizontal nav bar on phones */
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .brand {
+    padding: 14px 18px;
+  }
+
+  .menu {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .menu a {
+    white-space: nowrap;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .topbar,
+  .content,
+  .footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .stats-grid,
+  .equal-col,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | CampusDesk Student ERP</title>
+  <meta name="description" content="Simple college student ERP dashboard built using only HTML and CSS.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="results.html">Results &amp; Marks</a>
+        <a href="fees.html">Fees &amp; Payments</a>
+        <a href="profile.html">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026CS042<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <!-- Right Main Area -->
+    <div class="main-area">
+
+      <!-- Top Header Bar -->
+      <header class="topbar">
+        <h1>Dashboard</h1>
+        <div class="student-tag">
+          <span>Semester 1 · 2026–27</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <!-- Main Page Content -->
+      <main class="content">
+
+        <!-- Welcome Banner -->
+        <section class="welcome-box">
+          <div>
+            <h2>Welcome back, Aarav!</h2>
+            <p>B.Tech Computer Science · Section A · Room LH-204</p>
+          </div>
+          <a href="timetable.html" class="btn btn-primary">View Timetable</a>
+        </section>
+
+        <!-- Summary Stat Cards (4 Columns) -->
+        <section class="stats-grid" aria-label="Quick Summary">
+          <div class="stat-card">
+            <div class="label">Overall Attendance</div>
+            <div class="value">84%</div>
+            <div class="hint">164 of 196 classes attended</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="label">Current SGPA</div>
+            <div class="value">8.39</div>
+            <div class="hint">1st Semester (Mid-Sem est.)</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="label">Pending Fees</div>
+            <div class="value">&#8377;2,500</div>
+            <div class="hint">Exam fee due 10 Jan 2027</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="label">Active Subjects</div>
+            <div class="value">6</div>
+            <div class="hint">18 total credits</div>
+          </div>
+        </section>
+
+        <!-- Today's Classes + Attendance Overview -->
+        <div class="two-col">
+
+          <!-- Today's Classes Table -->
+          <section class="card">
+            <div class="card-header">
+              <h3>Today's Classes (Friday)</h3>
+              <a href="timetable.html">Full Schedule &rarr;</a>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Subject</th>
+                    <th>Room</th>
+                    <th>Type</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>09:00 AM</td>
+                    <td><strong>Programming in C</strong></td>
+                    <td>LH-204</td>
+                    <td><span class="badge badge-blue">Lecture</span></td>
+                  </tr>
+                  <tr>
+                    <td>10:00 AM</td>
+                    <td><strong>Engineering Maths I</strong></td>
+                    <td>LH-204</td>
+                    <td><span class="badge badge-blue">Lecture</span></td>
+                  </tr>
+                  <tr>
+                    <td>11:15 AM</td>
+                    <td><strong>Engineering Physics</strong></td>
+                    <td>LH-108</td>
+                    <td><span class="badge badge-blue">Lecture</span></td>
+                  </tr>
+                  <tr>
+                    <td>02:00 PM</td>
+                    <td><strong>C &amp; Web Lab</strong></td>
+                    <td>Lab 3</td>
+                    <td><span class="badge badge-green">Practical</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Quick Attendance Bars -->
+          <section class="card">
+            <div class="card-header">
+              <h3>Attendance Snapshot</h3>
+              <a href="attendance.html">Details &rarr;</a>
+            </div>
+            <div class="card-body">
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Programming in C</span>
+                  <strong>90%</strong>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill good" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Engineering Maths I</span>
+                  <strong>85%</strong>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill good" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Engineering Physics</span>
+                  <strong>72%</strong>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill low" style="width: 72%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>Basic Electrical Engg.</span>
+                  <strong>78%</strong>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill warn" style="width: 78%;"></div>
+                </div>
+              </div>
+
+              <div class="progress-item">
+                <div class="progress-label">
+                  <span>C &amp; Web Lab</span>
+                  <strong>95%</strong>
+                </div>
+                <div class="progress-bar">
+                  <div class="progress-fill good" style="width: 95%;"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Recent Notices & Upcoming Deadlines -->
+        <div class="equal-col">
+          <section class="card">
+            <div class="card-header">
+              <h3>Recent Notices</h3>
+              <a href="profile.html#notices">All Notices &rarr;</a>
+            </div>
+            <div class="card-body">
+              <ul class="notice-list">
+                <li>
+                  <span class="notice-title">End-Semester Exam Form Submission</span>
+                  <span class="notice-meta">Last date: 10 Jan 2027 · Exam Cell</span>
+                </li>
+                <li>
+                  <span class="notice-title">C Programming Practical File Checking</span>
+                  <span class="notice-meta">Monday, 04 Jan 2027 · Computer Lab 3</span>
+                </li>
+                <li>
+                  <span class="notice-title">Central Library Winter Book Renewal</span>
+                  <span class="notice-meta">Renew borrowed books by 05 Jan to avoid late fee</span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <h3>Upcoming Assignments</h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Task</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Maths Problem Set 4</td>
+                    <td>29 Dec</td>
+                    <td><span class="badge badge-amber">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>Physics Lab Record</td>
+                    <td>02 Jan</td>
+                    <td><span class="badge badge-amber">Pending</span></td>
+                  </tr>
+                  <tr>
+                    <td>HTML Portfolio Page</td>
+                    <td>22 Dec</td>
+                    <td><span class="badge badge-green">Submitted</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+        <span>Built using pure HTML &amp; CSS only</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

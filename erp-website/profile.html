@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Notices | CampusDesk Student ERP</title>
+  <meta name="description" content="Student profile details, expandable college notices using details/summary, and leave application form.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="results.html">Results &amp; Marks</a>
+        <a href="fees.html">Fees &amp; Payments</a>
+        <a href="profile.html" class="active">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026B01010789<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <h1>Profile &amp; Notices</h1>
+        <div class="student-tag">
+          <span>Roll No: 2026B01010789</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <main class="content">
+
+        <!-- Student Profile Details (2 Columns) -->
+        <div class="equal-col">
+          <section class="card">
+            <div class="card-header">
+              <h3>Personal Details</h3>
+              <span class="badge badge-green">Active Student</span>
+            </div>
+            <div class="card-body">
+              <div class="info-row">
+                <span class="key">Full Name</span>
+                <span class="val">Aarav Sharma</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Roll Number</span>
+                <span class="val">2026B01010789</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Date of Birth</span>
+                <span class="val">14 March 2008</span>
+              </div>
+              <div class="info-row">
+                <span class="key">College Email</span>
+                <span class="val">aarav.2026B01010789@abes.ac.in</span>
+              <div class="info-row">
+                <span class="key">Phone</span>
+                <span class="val">+91 98765 43210</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Hostel / Block</span>
+                <span class="val">Vivekananda Hall, Room G16</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <h3>Academic Information</h3>
+            </div>
+            <div class="card-body">
+              <div class="info-row">
+                <span class="key">Program</span>
+                <span class="val">B.Tech Computer Science</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Year / Semester</span>
+                <span class="val">1st Year · Semester 1</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Section</span>
+                <span class="val">Section A (Batch 2026–30)</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Faculty Mentor</span>
+                <span class="val">Prof.(Dr.)Vivek Saxena</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Admission Quota</span>
+                <span class="val">Merit (General)</span>
+              </div>
+              <div class="info-row">
+                <span class="key">Library Card No.</span>
+                <span class="val">LIB-26-0842</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Expandable Notices using pure HTML <details> and <summary> -->
+        <section class="card" id="notices">
+          <div class="card-header">
+            <h3>Campus Notices &amp; Circulars (Click to expand)</h3>
+          </div>
+          <div>
+            <details class="faq" open>
+              <summary>
+                <span>End-Semester Exam Form Submission — Last Date 10 Jan 2027</span>
+                <span class="badge badge-amber">Exam Cell</span>
+              </summary>
+              <p>All 1st-year B.Tech students must pay the &#8377;2,500 examination registration fee and submit the signed exam form at the Academic Office before 5:00 PM on 10 January 2027.</p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>C Programming Practical File &amp; Viva Schedule</span>
+                <span class="badge badge-blue">CS Dept</span>
+              </summary>
+              <p>Section A practical file checking will take place on Monday, 04 January 2027 at 2:00 PM in Computer Lab 3. Bring your signed lab manual and college ID card.</p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>Central Library Winter Book Renewal Notice</span>
+                <span class="badge badge-green">Library</span>
+              </summary>
+              <p>Books issued during December can be renewed online or at the circulation desk by 05 January 2027 to avoid overdue fines of &#8377;5 per day.</p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>First-Year Coding Club Orientation</span>
+                <span class="badge badge-blue">Club Event</span>
+              </summary>
+              <p>The Student Coding Club is hosting a beginner HTML, CSS &amp; C workshop in Seminar Hall 2 on Saturday, 09 January 2027 from 10:30 AM to 1:00 PM.</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- Leave / Certificate Request Form -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Submit Leave Application / Certificate Request</h3>
+          </div>
+          <div class="card-body">
+            <form action="#" method="get">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="req-type">Request Type</label>
+                  <select id="req-type" name="req-type" required>
+                    <option value="">-- Choose request --</option>
+                    <option value="leave">Medical / Personal Leave</option>
+                    <option value="bonafide">Bonafide Certificate</option>
+                    <option value="id">Duplicate ID Card</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="req-date">Date (or Starting Date)</label>
+                  <input type="date" id="req-date" name="req-date" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="req-reason">Reason / Details</label>
+                <textarea id="req-reason" name="req-reason" placeholder="Briefly explain your request..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Request</button>
+              <button type="reset" class="btn btn-outline">Clear Form</button>
+            </form>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

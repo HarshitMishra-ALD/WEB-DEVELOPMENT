@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance | CampusDesk Student ERP</title>
+  <meta name="description" content="Subject-wise college attendance tracker with pure CSS progress bars.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="attendance.html" class="active">Attendance</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="results.html">Results &amp; Marks</a>
+        <a href="fees.html">Fees &amp; Payments</a>
+        <a href="profile.html">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026CS042<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <h1>Attendance Record</h1>
+        <div class="student-tag">
+          <span>Semester 1 · 2026–27</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <main class="content">
+
+        <!-- Summary Cards -->
+        <section class="stats-grid">
+          <div class="stat-card">
+            <div class="label">Total Classes</div>
+            <div class="value">196</div>
+            <div class="hint">Held till 25 Dec 2026</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Attended</div>
+            <div class="value">164</div>
+            <div class="hint">Marked present</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Missed</div>
+            <div class="value">32</div>
+            <div class="hint">Includes 3 medical days</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Overall %</div>
+            <div class="value">84%</div>
+            <div class="hint">Above 75% requirement</div>
+          </div>
+        </section>
+
+        <!-- Low Attendance Warning Box -->
+        <div class="note-box warn">
+          <strong>Attendance Alert:</strong> Your attendance in <strong>Engineering Physics (PH101)</strong> is <strong>72%</strong>.
+          You must attend the next <strong>4 consecutive classes</strong> without missing to reach the minimum <strong>75%</strong> rule.
+        </div>
+
+        <!-- Subject-wise Table -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Subject-wise Attendance</h3>
+            <span class="badge badge-blue">Minimum Required: 75%</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Subject Name</th>
+                  <th>Faculty</th>
+                  <th>Attended</th>
+                  <th>Total</th>
+                  <th>Percentage</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>CS101</td>
+                  <td><strong>Programming in C</strong></td>
+                  <td>Dr. Neha Kulkarni</td>
+                  <td>36</td>
+                  <td>40</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill good" style="width: 90%;"></div>
+                    </div>
+                    <strong>90%</strong>
+                  </td>
+                  <td><span class="badge badge-green">Safe</span></td>
+                </tr>
+                <tr>
+                  <td>MA101</td>
+                  <td><strong>Engineering Mathematics I</strong></td>
+                  <td>Prof. Rajesh Verma</td>
+                  <td>34</td>
+                  <td>40</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill good" style="width: 85%;"></div>
+                    </div>
+                    <strong>85%</strong>
+                  </td>
+                  <td><span class="badge badge-green">Safe</span></td>
+                </tr>
+                <tr>
+                  <td>PH101</td>
+                  <td><strong>Engineering Physics</strong></td>
+                  <td>Dr. Suresh Menon</td>
+                  <td>26</td>
+                  <td>36</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill low" style="width: 72%;"></div>
+                    </div>
+                    <strong>72%</strong>
+                  </td>
+                  <td><span class="badge badge-red">Low (&lt;75%)</span></td>
+                </tr>
+                <tr>
+                  <td>EE101</td>
+                  <td><strong>Basic Electrical Engineering</strong></td>
+                  <td>Prof. Kavita Rao</td>
+                  <td>28</td>
+                  <td>36</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill warn" style="width: 78%;"></div>
+                    </div>
+                    <strong>78%</strong>
+                  </td>
+                  <td><span class="badge badge-amber">Borderline</span></td>
+                </tr>
+                <tr>
+                  <td>HS101</td>
+                  <td><strong>Communication Skills</strong></td>
+                  <td>Ms. Ananya Iyer</td>
+                  <td>21</td>
+                  <td>24</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill good" style="width: 88%;"></div>
+                    </div>
+                    <strong>88%</strong>
+                  </td>
+                  <td><span class="badge badge-green">Safe</span></td>
+                </tr>
+                <tr>
+                  <td>CS102</td>
+                  <td><strong>C Programming &amp; Web Lab</strong></td>
+                  <td>Mr. Vikram Joshi</td>
+                  <td>19</td>
+                  <td>20</td>
+                  <td>
+                    <div class="progress-bar small">
+                      <div class="progress-fill good" style="width: 95%;"></div>
+                    </div>
+                    <strong>95%</strong>
+                  </td>
+                  <td><span class="badge badge-green">Safe</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Helpful Note -->
+        <div class="note-box">
+          <strong>University Rule:</strong> Students must keep at least 75% attendance in each subject to sit for end-semester exams. Medical leave applications should be submitted within 3 days via the Profile &amp; Notices page.
+        </div>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+        <span>Built using pure HTML &amp; CSS only</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fees &amp; Payments | CampusDesk Student ERP</title>
+  <meta name="description" content="College semester fee breakdown, payment receipts, and fee query form.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>CampusDesk</h2>
+        <p>Student ERP Portal</p>
+      </div>
+
+      <nav class="menu" aria-label="Main Navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="results.html">Results &amp; Marks</a>
+        <a href="fees.html" class="active">Fees &amp; Payments</a>
+        <a href="profile.html">Profile &amp; Notices</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <strong>Aarav Sharma</strong>
+        Roll No: 2026CS042<br>
+        B.Tech CS · 1st Year
+      </div>
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+        <h1>Fees &amp; Payments</h1>
+        <div class="student-tag">
+          <span>Academic Year 2026–27</span>
+          <div class="avatar" aria-hidden="true">AS</div>
+        </div>
+      </header>
+
+      <main class="content">
+
+        <!-- Fee Summary Cards -->
+        <section class="three-col">
+          <div class="stat-card">
+            <div class="label">Total Semester Fee</div>
+            <div class="value">&#8377;55,000</div>
+            <div class="hint">Semester 1 (B.Tech CS)</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Amount Paid</div>
+            <div class="value" style="color: #15803d;">&#8377;52,500</div>
+            <div class="hint">Paid via UPI &amp; Net Banking</div>
+          </div>
+          <div class="stat-card">
+            <div class="label">Balance Due</div>
+            <div class="value" style="color: #b45309;">&#8377;2,500</div>
+            <div class="hint">Due date: 10 Jan 2027</div>
+          </div>
+        </section>
+
+        <!-- Fee Breakdown Table -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Fee Structure &amp; Receipts</h3>
+            <span class="badge badge-amber">1 Pending Payment</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Receipt No.</th>
+                  <th>Fee Category</th>
+                  <th>Due Date</th>
+                  <th>Paid On</th>
+                  <th class="text-right">Amount</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>REC-2026-1042</td>
+                  <td><strong>Tuition Fee (Sem 1)</strong></td>
+                  <td>15 Aug 2026</td>
+                  <td>10 Aug 2026</td>
+                  <td class="text-right"><strong>&#8377;45,000</strong></td>
+                  <td><span class="badge badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>REC-2026-1043</td>
+                  <td><strong>Lab &amp; Central Library Fee</strong></td>
+                  <td>15 Aug 2026</td>
+                  <td>10 Aug 2026</td>
+                  <td class="text-right"><strong>&#8377;6,500</strong></td>
+                  <td><span class="badge badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>REC-2026-1089</td>
+                  <td><strong>Sports &amp; Student Activity Fee</strong></td>
+                  <td>30 Aug 2026</td>
+                  <td>24 Aug 2026</td>
+                  <td class="text-right"><strong>&#8377;1,000</strong></td>
+                  <td><span class="badge badge-green">Paid</span></td>
+                </tr>
+                <tr>
+                  <td>—</td>
+                  <td><strong>End-Semester Exam Fee</strong></td>
+                  <td>10 Jan 2027</td>
+                  <td>Not paid yet</td>
+                  <td class="text-right"><strong>&#8377;2,500</strong></td>
+                  <td><span class="badge badge-amber">Pending</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Simple HTML Query Form -->
+        <section class="card">
+          <div class="card-header">
+            <h3>Ask the Accounts Office</h3>
+          </div>
+          <div class="card-body">
+            <form action="#" method="get">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fee-type">Query Category</label>
+                  <select id="fee-type" name="fee-type" required>
+                    <option value="">-- Select an option --</option>
+                    <option value="receipt">Missing Payment Receipt</option>
+                    <option value="scholarship">Scholarship Deduction</option>
+                    <option value="exam-fee">Exam Fee Extension</option>
+                    <option value="other">Other Fee Question</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="ref-no">Transaction / Receipt ID (optional)</label>
+                  <input type="text" id="ref-no" name="ref-no" placeholder="e.g. REC-2026-1042">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="fee-msg">Message</label>
+                <textarea id="fee-msg" name="fee-msg" placeholder="Write your question clearly..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit Query</button>
+            </form>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>CampusDesk · First-Year Student ERP Project</span>
+        <span>Built using pure HTML &amp; CSS only</span>
+      </footer>
+
+    </div>
+  </div>
+
+</body>
+</html>
